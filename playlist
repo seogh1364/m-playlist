@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Audiowide&display=swap" rel="stylesheet">
+    <title>Cyberpunk theme</title>
+    
+    <style>
+        /* 여기서부터 자유롭게 코딩을 시작하세요! */
+        /* (강사님이 주신 필수 색상 2개 잊지 마세요!) */
+
+        * {
+            margin: 10;
+            padding: 0;
+            /* 테두리 두께를 크기에 포함시키는 마법의 속성 (나중에 배웁니다!) */
+            box-sizing: border-box;
+            
+        }
+
+        body {
+            /* 0. 배경색과 기본 폰트 설정, 전체 여백 */
+            background-color: #4B0082;
+            color: #FF007F; 
+            font-family: 'Audiowide', sans-serif;
+            font-size:larger;
+            padding: 20px;
+        }
+        /* 1. 타이포그래피 (h1, h2, .artist-name 등) 폰트, 색상, 크기, 정렬 */
+        h1 {
+            color: #FF007F; 
+            text-align: center;
+            margin-bottom: 10px;
+            text-shadow: 0 0 15px #FF007F;
+        }
+        h2 {
+            color: #FF007F;
+            margin-bottom: 10px;
+            text-shadow: 0 0 10px #FF007F;          
+        }
+        .artist-name {
+            text-align: center;
+        }
+        .subtitle {
+            text-align: center;
+        }
+        
+
+        
+        
+        /* 2. 가사 영역 (.lyrics-box) 및 하이라이트 글자(.highlight) 강조 */
+        .lyrics-box {
+            border: 2px dashed #FF007F; 
+            text-align: center;
+        }
+        .highlight {
+            color: #FF007F;
+            font-weight: bold;
+        }
+        /* 3. 목록(#charm-list) 불릿 기호 지우고 예쁘게 꾸미기 */
+        #charm-list {
+            margin-left: 25px;
+            list-style:lower-alpha;
+        }
+         
+        /* 4. 표(#track-table) 한 줄 테두리(border-collapse), 패딩, 짝수줄 배경색(:nth-child) */
+        #track-table {
+            width: 50%;
+            border-collapse: collapse;
+            margin-top: 10px;
+            margin-bottom: 5%;
+
+        }
+        #track-table th, #track-table td {
+            border: 2px solid #FF007F;
+
+        }
+        
+        
+        /* 5. 버튼(.listen-btn) 꾸미고 호버(:hover) 효과 넣기 */
+        .listen-btn {
+            background-color: #FF007F;
+            color:#4B0082;
+            border: 3px solid #4B0082;
+            font-size:xx-large;
+            font-weight: bold;
+        }
+        .listen-btn:hover {
+            background-color: #4B0082; 
+            color: #FF007F;  
+        }
+
+    </style>
+</head>
+<body>
+    <header id="album-header">
+        <p class="artist-name">Cyberpunk theme</p>
+        <h1>J-pop playlist</h1>
+        <p class="subtitle"><strong>각자의 취향이 섞여있는 플레이리스트</strong></p>
+    </header>
+
+    <section class="lyrics-section" >
+        <h2>🎵 내가 추천한 노래 가사</h2>
+        
+        <div class="lyrics-box">
+            <p>So, get away</p>
+            <p>그래, 떠나가</p>
+            <p class="highlight">Another way to feel what you didn't want yourself to know</p>
+            <p>네가 애써 외면해왔던 것을 느낄 다른 곳으로</p>
+            <p>And let yourself go</p>
+            <p>자신을 그만 놓아줘</p>
+        </div>
+    </section>
+
+    <section class="info-section">
+        <h2>✨ 입덕 포인트</h2>
+        <ul id="charm-list">
+            <li>아련하고 몽환적인 사운드</li>
+            <li>가사에 담긴 간절한 그리움</li>
+            <li>애니메이션 '엣지러너'와의 강력한 서사</li>
+        </ul>
+    </section>
+
+    <section class="track-section">
+        <h2>🎧 추천 플레이리스트</h2>
+        <table id="track-table">
+            <thead>
+                <tr>
+                    <th>Track</th>
+                    <th>곡명</th>
+                    <th>Play Time</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>01</td>
+                    <td>I Really Want to Stay at Your House</td>
+                    <td>4:06</td>
+                </tr>
+                <tr>
+                    <td>02</td>
+                    <td>Official髭男dism - Same Blue</td>
+                    <td>4:14</td>
+                </tr>
+                <tr>
+                    <td>03</td>
+                    <td>Kenshi Yonezu - Shinigami</td>
+                    <td>1:59</td>
+                </tr>
+                <tr>
+                    <td>04</td>
+                    <td>natori - Propose</td>
+                    <td>2:58</td>
+                </tr>
+                <tr>
+                    <td>05</td>
+                    <td>ray - 超かぐや姫！Version</td>
+                    <td>2:29</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <footer id="album-footer">
+        <button class="listen-btn">전곡 스밍하러 가기</button>
+    </footer>
+</body>
+</html>
